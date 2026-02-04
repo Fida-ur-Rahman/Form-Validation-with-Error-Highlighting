@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form with Validation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Create Account</h1>
+            <p>Register to access exclusive features and content</p>
+        </div>
+        
+        <div class="form-container">
+            <form id="registrationForm">
+                <div class="form-group" id="nameGroup">
+                    <label>Full Name <span class="required">*</span></label>
+                    <div class="input-container">
+                        <i class="fas fa-user input-icon"></i>
+                        <input type="text" id="name" placeholder="Enter your full name">
+                        <i class="fas fa-check validation-icon"></i>
+                        <i class="fas fa-times validation-icon"></i>
+                    </div>
+                    <div class="error-message" id="nameError">Name must be at least 3 characters long</div>
+                    <div class="requirements">
+                        <ul>
+                            <li id="nameLengthReq"><i class="fas fa-circle"></i> At least 3 characters</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="form-group" id="emailGroup">
+                    <label>Email Address <span class="required">*</span></label>
+                    <div class="input-container">
+                        <i class="fas fa-envelope input-icon"></i>
+                        <input type="email" id="email" placeholder="Enter your email address">
+                        <i class="fas fa-check validation-icon"></i>
+                        <i class="fas fa-times validation-icon"></i>
+                    </div>
+                    <div class="error-message" id="emailError">Please enter a valid email address</div>
+                    <div class="requirements">
+                        <ul>
+                            <li id="emailFormatReq"><i class="fas fa-circle"></i> Must be a valid email format</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="form-group" id="passwordGroup">
+                    <label>Password <span class="required">*</span></label>
+                    <div class="input-container">
+                        <i class="fas fa-lock input-icon"></i>
+                        <input type="password" id="password" placeholder="Create a secure password">
+                        <i class="fas fa-check validation-icon"></i>
+                        <i class="fas fa-times validation-icon"></i>
+                    </div>
+                    <div class="error-message" id="passwordError">Password must be at least 6 characters and include a number</div>
+                    <div class="requirements">
+                        <ul>
+                            <li id="passwordLengthReq"><i class="fas fa-circle"></i> At least 6 characters</li>
+                            <li id="passwordNumberReq"><i class="fas fa-circle"></i> Must include at least one number</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-btn" id="submitBtn" disabled>Create Account</button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle"></i>
+                <h3>Registration Successful!</h3>
+                <p>Thank you for registering. Your account has been created successfully.</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Already have an account? <a href="#" style="color:#6a11cb;">Sign in here</a></p>
+        </div>
+    </div>
+</body>
+<script src="./From.js"></script>
+</html>
